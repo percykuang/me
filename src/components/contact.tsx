@@ -1,10 +1,10 @@
-import { profile } from "../data/profile";
-import { usePointerVars } from "../hooks/use-pointer-vars";
-import { ArrowUpRight, GitHub } from "./icons";
-import { Reveal } from "./reveal";
+import { profile } from '../data/profile'
+import { usePointerVars } from '../hooks/use-pointer-vars'
+import { ArrowUpRight, GitHub } from './icons'
+import { Reveal } from './reveal'
 
 export function Contact() {
-  const onPointerMove = usePointerVars<HTMLDivElement>();
+  const onPointerMove = usePointerVars<HTMLDivElement>()
 
   return (
     <section id="contact" className="mx-auto max-w-5xl px-6 py-20 sm:py-24">
@@ -42,5 +42,5 @@ export function Contact() {
         </div>
       </Reveal>
     </section>
-  );
+  )
 }

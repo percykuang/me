@@ -1,6 +1,6 @@
-import { about, focus } from "../data/profile";
-import { Reveal } from "./reveal";
-import { Section } from "./section";
+import { about, focus } from '../data/profile'
+import { Reveal } from './reveal'
+import { Section } from './section'
 
 export function About() {
   return (
@@ -32,5 +32,5 @@ export function About() {
         </ul>
       </div>
     </Section>
-  );
+  )
 }

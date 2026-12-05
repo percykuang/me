@@ -1,8 +1,8 @@
-import { projects, type Project } from "../data/profile";
-import { usePointerVars } from "../hooks/use-pointer-vars";
-import { ArrowUpRight } from "./icons";
-import { Reveal } from "./reveal";
-import { Section } from "./section";
+import { projects, type Project } from '../data/profile'
+import { usePointerVars } from '../hooks/use-pointer-vars'
+import { ArrowUpRight } from './icons'
+import { Reveal } from './reveal'
+import { Section } from './section'
 
 export function Projects() {
   return (
@@ -17,18 +17,18 @@ export function Projects() {
           <Reveal
             key={project.name}
             delay={(i % 2) * 80}
-            className={project.featured ? "sm:col-span-2" : ""}
+            className={project.featured ? 'sm:col-span-2' : ''}
           >
             <ProjectCard project={project} />
           </Reveal>
         ))}
       </div>
     </Section>
-  );
+  )
 }
 
 function ProjectCard({ project }: { project: Project }) {
-  const onPointerMove = usePointerVars<HTMLElement>();
+  const onPointerMove = usePointerVars<HTMLElement>()
 
   return (
     <article
@@ -51,7 +51,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
 
         <p
-          className={`mt-3 flex-1 text-sm leading-relaxed ${project.featured ? "sm:max-w-2xl sm:text-base" : ""}`}
+          className={`mt-3 flex-1 text-sm leading-relaxed ${project.featured ? 'sm:max-w-2xl sm:text-base' : ''}`}
         >
           {project.description}
         </p>
@@ -84,5 +84,5 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
       </div>
     </article>
-  );
+  )
 }

@@ -1,6 +1,6 @@
-import { profile } from "../data/profile";
+import { profile } from '../data/profile'
 
-const year = new Date().getFullYear();
+const year = new Date().getFullYear()
 
 export function Footer() {
   return (
@@ -12,5 +12,5 @@ export function Footer() {
         <p className="font-mono">Built with React · TypeScript · Tailwind CSS</p>
       </div>
     </footer>
-  );
+  )
 }

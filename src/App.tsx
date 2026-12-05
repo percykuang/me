@@ -1,10 +1,10 @@
-import { About } from "./components/about";
-import { Contact } from "./components/contact";
-import { Footer } from "./components/footer";
-import { Header } from "./components/header";
-import { Hero } from "./components/hero";
-import { Projects } from "./components/projects";
-import { Stack } from "./components/stack";
+import { About } from './components/about'
+import { Contact } from './components/contact'
+import { Footer } from './components/footer'
+import { Header } from './components/header'
+import { Hero } from './components/hero'
+import { Projects } from './components/projects'
+import { Stack } from './components/stack'
 
 export default function App() {
   return (
@@ -19,5 +19,5 @@ export default function App() {
       </main>
       <Footer />
     </>
-  );
+  )
 }

@@ -1,6 +1,6 @@
-import { stack } from "../data/profile";
-import { Reveal } from "./reveal";
-import { Section } from "./section";
+import { stack } from '../data/profile'
+import { Reveal } from './reveal'
+import { Section } from './section'
 
 export function Stack() {
   return (
@@ -15,7 +15,7 @@ export function Stack() {
           <Reveal
             key={group.label}
             delay={(i % 2) * 80}
-            className="border-zinc-200 bg-white/50 p-6 not-last:border-b sm:p-7 sm:odd:border-r sm:[&:nth-last-child(2)]:border-b-0 dark:border-zinc-800 dark:bg-zinc-900/40"
+            className="border-zinc-200 bg-white/50 p-6 not-last:border-b sm:p-7 sm:odd:border-r dark:border-zinc-800 dark:bg-zinc-900/40 sm:[&:nth-last-child(2)]:border-b-0"
           >
             <h3 className="font-mono text-xs tracking-wider text-zinc-400 uppercase dark:text-zinc-500">
               {group.label}
@@ -34,5 +34,5 @@ export function Stack() {
         ))}
       </div>
     </Section>
-  );
+  )
 }

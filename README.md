@@ -25,6 +25,15 @@ pnpm dev
 | `pnpm format`  | oxfmt 格式化全部文件                     |
 | `pnpm check`   | 检查 + 格式校验 + 类型检查，提交前跑一遍 |
 
+## 代码规范
+
+参考 Vite、Vitest 的做法，用 oxfmt 格式化、oxlint 检查：
+
+- 单引号、不写分号、多行末尾加逗号，每行最多 100 字符
+- import 自动排序，Tailwind 类名按官方顺序自动排序
+- oxlint 开启 correctness（报错）以及 suspicious、perf（警告），并加上 React Hooks 规则
+- `.editorconfig` 统一缩进和换行；VS Code 安装推荐的 Oxc 插件后，保存时会自动格式化
+
 ## 修改内容
 
 页面上的文字（简介、项目、技术栈）都在 `src/data/profile.ts`，改这一个文件即可。

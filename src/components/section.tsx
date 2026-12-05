@@ -1,13 +1,13 @@
-import type { ReactNode } from "react";
-import { Reveal } from "./reveal";
+import type { ReactNode } from 'react'
+import { Reveal } from './reveal'
 
 type SectionProps = {
-  id: string;
-  index: string;
-  title: string;
-  description?: string;
-  children: ReactNode;
-};
+  id: string
+  index: string
+  title: string
+  description?: string
+  children: ReactNode
+}
 
 export function Section({ id, index, title, description, children }: SectionProps) {
   return (
@@ -23,5 +23,5 @@ export function Section({ id, index, title, description, children }: SectionProp
       </Reveal>
       {children}
     </section>
-  );
+  )
 }
