@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTheme } from "../hooks/use-theme";
 import { Moon, Sun } from "./icons";
+import { Logo } from "./logo";
 
 const nav = [
   { label: "关于", href: "#about" },
@@ -31,12 +32,10 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
         <a
           href="#top"
-          className="group flex items-center gap-2 font-mono text-sm font-semibold text-zinc-900 dark:text-zinc-100"
+          aria-label="回到顶部"
+          className="flex items-center text-zinc-900 transition-opacity hover:opacity-70 dark:text-zinc-100"
         >
-          <span className="grid size-7 place-items-center rounded-md bg-zinc-900 text-xs text-zinc-50 dark:bg-zinc-100 dark:text-zinc-900">
-            pk
-          </span>
-          <span className="hidden sm:inline">percykuang.me</span>
+          <Logo className="h-8 w-auto" />
         </a>
 
         <nav className="flex items-center gap-1">
