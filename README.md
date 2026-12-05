@@ -31,7 +31,9 @@ pnpm dev
 
 ## 部署
 
-项目托管在腾讯云 EdgeOne Makers，已关联本仓库。推送到 `master` 分支会自动构建并部署：
+项目托管在腾讯云 EdgeOne Makers（项目名 `percykuang-me`），已关联本仓库。推送到 `master` 分支会自动构建并部署：
 
-- 构建命令：`pnpm build`
+- 构建命令：`pnpm run build`
 - 输出目录：`dist`
+- 加速区域：全球可用区（不含中国大陆）。`percykuang.me` 没有 ICP 备案，所以不能使用中国大陆节点；备案后需要新建一个「含中国大陆」的项目并重新绑定域名，因为项目创建后不能修改加速区域。
+- 域名解析在阿里云：`@` 的 CNAME 指向 `percykuang.me.pages.dnsoe5.com`，`edgeonereclaim` 的 TXT 记录用于 EdgeOne 验证域名归属。
