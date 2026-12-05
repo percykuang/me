@@ -7,16 +7,46 @@
     "perf": "warn"
   },
   "rules": {
-    "eqeqeq": ["warn", "always", { "null": "never" }],
+    "eqeqeq": [
+      "warn",
+      "always",
+      {
+        "null": "never"
+      }
+    ],
     "prefer-const": "warn",
-    "no-console": ["warn", { "allow": ["warn", "error"] }],
+    "no-console": [
+      "warn",
+      {
+        "allow": ["warn", "error"]
+      }
+    ],
     "react/rules-of-hooks": "error",
     "react/exhaustive-deps": "warn",
     "react/self-closing-comp": "warn",
     "react/no-array-index-key": "warn",
     "react/react-in-jsx-scope": "off",
     "typescript/consistent-type-imports": "warn",
-    "import/no-unassigned-import": ["warn", { "allow": ["**/*.css"] }]
+    "import/no-unassigned-import": [
+      "warn",
+      {
+        "allow": ["**/*.css"]
+      }
+    ],
+    "better-tailwindcss/enforce-canonical-classes": "warn",
+    "better-tailwindcss/enforce-shorthand-classes": "warn",
+    "better-tailwindcss/no-duplicate-classes": "warn",
+    "better-tailwindcss/no-deprecated-classes": "warn",
+    "better-tailwindcss/no-unnecessary-whitespace": "warn",
+    "better-tailwindcss/no-unknown-classes": "error",
+    "better-tailwindcss/no-conflicting-classes": "error",
+    "better-tailwindcss/no-concatenated-classes": "error"
   },
-  "ignorePatterns": ["dist"]
+  "ignorePatterns": ["dist"],
+  "jsPlugins": ["eslint-plugin-better-tailwindcss"],
+  "settings": {
+    "better-tailwindcss": {
+      "entryPoint": "src/index.css"
+    }
+  }
 }

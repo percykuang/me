@@ -6,7 +6,7 @@ export function About() {
   return (
     <Section id="about" index="01 / About" title="关于我">
       <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr]">
-        <div className="space-y-5 text-base leading-relaxed sm:text-lg sm:leading-relaxed">
+        <div className="space-y-5 text-base/relaxed sm:text-lg/relaxed">
           {about.map((paragraph, i) => (
             <Reveal key={paragraph} as="p" delay={i * 80}>
               {paragraph}
@@ -26,7 +26,7 @@ export function About() {
                 <span className="font-mono text-xs text-zinc-400 dark:text-zinc-500">0{i + 1}</span>
                 <h3 className="font-medium text-zinc-900 dark:text-zinc-100">{item.title}</h3>
               </div>
-              <p className="mt-2 pl-7 text-sm leading-relaxed">{item.description}</p>
+              <p className="mt-2 pl-7 text-sm/relaxed">{item.description}</p>
             </Reveal>
           ))}
         </ul>

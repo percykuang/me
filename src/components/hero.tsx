@@ -12,12 +12,12 @@ export function Hero() {
       onPointerMove={onPointerMove}
       className="relative overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28"
     >
-      <div aria-hidden className="hero-grid pointer-events-none absolute inset-0" />
-      <div aria-hidden className="spotlight pointer-events-none absolute inset-0" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 hero-grid" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 spotlight" />
 
       <div className="relative mx-auto grid max-w-5xl items-center gap-14 px-6 lg:grid-cols-[1.15fr_1fr]">
         <div>
-          <p className="hero-in inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white/60 px-3 py-1 font-mono text-xs text-zinc-500 backdrop-blur dark:border-zinc-800 dark:bg-zinc-900/60 dark:text-zinc-400">
+          <p className="inline-flex hero-in items-center gap-2 rounded-full border border-zinc-200 bg-white/60 px-3 py-1 font-mono text-xs text-zinc-500 backdrop-blur-sm dark:border-zinc-800 dark:bg-zinc-900/60 dark:text-zinc-400">
             <span className="relative flex size-1.5">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-sky-400 opacity-60 motion-reduce:hidden" />
               <span className="relative inline-flex size-1.5 rounded-full bg-sky-500" />
@@ -26,13 +26,13 @@ export function Hero() {
           </p>
 
           <h1
-            className="hero-in mt-6 text-4xl font-semibold tracking-tight text-zinc-900 sm:text-5xl sm:leading-[1.15] dark:text-zinc-50"
+            className="mt-6 hero-in text-4xl font-semibold tracking-tight text-zinc-900 sm:text-5xl sm:leading-[1.15] dark:text-zinc-50"
             style={{ animationDelay: '80ms' }}
           >
             你好，我是 {profile.shortName}。
-            <span className="mt-3 block text-2xl leading-snug text-pretty text-zinc-500 sm:text-[2rem] dark:text-zinc-400">
+            <span className="mt-3 block text-2xl/snug text-pretty text-zinc-500 sm:text-[2rem] dark:text-zinc-400">
               {profile.headline.before}
-              <span className="bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text whitespace-nowrap text-transparent dark:from-sky-400 dark:to-indigo-400">
+              <span className="bg-linear-to-r from-sky-500 to-indigo-500 bg-clip-text whitespace-nowrap text-transparent dark:from-sky-400 dark:to-indigo-400">
                 {profile.headline.highlight}
               </span>
               {profile.headline.after}
@@ -40,14 +40,14 @@ export function Hero() {
           </h1>
 
           <p
-            className="hero-in mt-6 max-w-xl text-base leading-relaxed sm:text-lg"
+            className="mt-6 max-w-xl hero-in text-base/relaxed sm:text-lg"
             style={{ animationDelay: '160ms' }}
           >
             {profile.intro}
           </p>
 
           <div
-            className="hero-in mt-9 flex flex-wrap items-center gap-3"
+            className="mt-9 flex hero-in flex-wrap items-center gap-3"
             style={{ animationDelay: '240ms' }}
           >
             <a
@@ -61,7 +61,7 @@ export function Hero() {
               href={profile.github}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-white/60 px-4 py-2.5 text-sm font-medium text-zinc-700 backdrop-blur transition-colors hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:bg-zinc-900/60 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-zinc-100"
+              className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-white/60 px-4 py-2.5 text-sm font-medium text-zinc-700 backdrop-blur-sm transition-colors hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:bg-zinc-900/60 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-zinc-100"
             >
               <GitHub />
               GitHub
@@ -81,12 +81,12 @@ function CodeCard() {
 
   return (
     <div
-      className="hero-in relative hidden lg:block"
+      className="relative hidden hero-in lg:block"
       style={{ animationDelay: '320ms' }}
       aria-hidden
     >
-      <div className="absolute -inset-px rounded-2xl bg-gradient-to-b from-zinc-200 to-transparent dark:from-zinc-700/70" />
-      <div className="relative overflow-hidden rounded-2xl bg-white/90 shadow-xl shadow-zinc-900/5 backdrop-blur dark:bg-zinc-900/90 dark:shadow-black/30">
+      <div className="absolute -inset-px rounded-2xl bg-linear-to-b from-zinc-200 to-transparent dark:from-zinc-700/70" />
+      <div className="relative overflow-hidden rounded-2xl bg-white/90 shadow-xl shadow-zinc-900/5 backdrop-blur-sm dark:bg-zinc-900/90 dark:shadow-black/30">
         <div className="flex items-center gap-2 border-b border-zinc-100 px-4 py-3 dark:border-zinc-800">
           {/* macOS 窗口的红黄绿三色按钮 */}
           <span className="size-3 rounded-full bg-[#ff5f57] ring-1 ring-black/10 ring-inset" />
@@ -94,7 +94,7 @@ function CodeCard() {
           <span className="size-3 rounded-full bg-[#28c840] ring-1 ring-black/10 ring-inset" />
           <span className="ml-3 font-mono text-xs text-zinc-400 dark:text-zinc-500">percy.ts</span>
         </div>
-        <pre className="overflow-x-auto px-5 py-5 font-mono text-[13px] leading-7">
+        <pre className="overflow-x-auto p-5 font-mono text-[13px]/7">
           <code>
             <Line n={1}>
               <K>const</K> <V>percy</V> = {'{'}

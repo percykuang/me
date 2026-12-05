@@ -7,10 +7,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "lint": "oxlint",
+    "lint": "oxlint --deny-warnings",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "check": "pnpm lint && pnpm format:check && tsc -b"
+    "check": "pnpm lint && pnpm format:check && tsc -b",
+    "lint:fix": "oxlint --fix",
+    "prepare": "simple-git-hooks"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -21,10 +23,18 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "eslint-plugin-better-tailwindcss": "^4.11.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
+    "simple-git-hooks": "^2.14.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.1"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm check"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

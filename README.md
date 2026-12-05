@@ -32,7 +32,16 @@ pnpm dev
 - 单引号、不写分号、多行末尾加逗号，每行最多 100 字符
 - import 自动排序，Tailwind 类名按官方顺序自动排序
 - oxlint 开启 correctness（报错）以及 suspicious、perf（警告），并加上 React Hooks 规则
-- `.editorconfig` 统一缩进和换行；VS Code 安装推荐的 Oxc 插件后，保存时会自动格式化
+- Tailwind 类名用 `eslint-plugin-better-tailwindcss` 检查：不存在的类、互相冲突的类、有官方简写或已废弃的写法都会报出来
+- 自定义工具类写在 `src/index.css` 里，用 `@utility` 注册，否则会被当成不存在的类
+- **警告也算失败**：`pnpm lint` 带 `--deny-warnings`
+- `.editorconfig` 统一缩进和换行；VS Code 安装推荐的 Oxc 和 Tailwind 插件后，保存时会自动格式化和修复
+
+### 自动把关
+
+- **提交前**：`pnpm install` 时会通过 `simple-git-hooks` 装好 pre-commit 钩子，每次 `git commit` 前自动跑 `pnpm check`，不通过就提交不了
+- **推送后**：GitHub Actions（`.github/workflows/ci.yml`）在每次推送到 `master` 和每个 PR 上跑 `pnpm check` 和 `pnpm build`
+- 大部分 Tailwind 写法问题可以用 `pnpm lint:fix` 自动修复
 
 ## 修改内容
 

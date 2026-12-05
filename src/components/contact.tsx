@@ -13,10 +13,10 @@ export function Contact() {
           onPointerMove={onPointerMove}
           className="group relative overflow-hidden rounded-3xl border border-zinc-200 bg-white/60 px-6 py-14 text-center sm:px-12 sm:py-20 dark:border-zinc-800 dark:bg-zinc-900/40"
         >
-          <div aria-hidden className="hero-grid pointer-events-none absolute inset-0" />
+          <div aria-hidden className="pointer-events-none absolute inset-0 hero-grid" />
           <div
             aria-hidden
-            className="card-glow pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+            className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 card-glow group-hover:opacity-100"
           />
           <div className="relative">
             <p className="font-mono text-xs tracking-widest text-sky-600 uppercase dark:text-sky-400">

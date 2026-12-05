@@ -37,7 +37,7 @@ function ProjectCard({ project }: { project: Project }) {
     >
       <div
         aria-hidden
-        className="card-glow pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 card-glow group-hover:opacity-100"
       />
 
       <div className="relative flex flex-1 flex-col">
@@ -51,7 +51,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
 
         <p
-          className={`mt-3 flex-1 text-sm leading-relaxed ${project.featured ? 'sm:max-w-2xl sm:text-base' : ''}`}
+          className={`mt-3 flex-1 text-sm/relaxed ${project.featured ? 'sm:max-w-2xl sm:text-base' : ''}`}
         >
           {project.description}
         </p>
